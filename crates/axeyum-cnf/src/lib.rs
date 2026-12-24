@@ -63,6 +63,7 @@ pub mod interrupt;
 mod lrat;
 pub mod pass_work;
 pub mod phase_policy;
+mod proof_io;
 mod proof_sat;
 mod reduction_link;
 mod simplify;
@@ -126,6 +127,7 @@ pub use lrat::{
     elaborate_drat_to_lrat_backward, elaborate_drat_to_lrat_with_limits_and_progress, parse_lrat,
     write_lrat,
 };
+pub use proof_io::{DratFileReader, open_drat_reader, resolve_drat_or_gzip_path};
 pub use proof_sat::incremental::{
     DerivedClauseLimit, DerivedClauseLimits, DerivedClauseUsage, IncrementalSolveOutcome,
     NativeIncrementalCdcl, clause_storage_addressable, variable_storage_addressable,

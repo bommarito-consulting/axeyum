@@ -24,6 +24,7 @@ default = []
 
 [dependencies]
 axeyum-aig.workspace = true
+flate2.workspace = true
 
 # Browser-compatible monotonic clock for timeouts/telemetry (ADR-0017); only on
 # wasm32, where `std::time::Instant` has no clock in the browser.

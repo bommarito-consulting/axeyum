@@ -135,6 +135,7 @@ dependencies = [
  "axeyum-bv",
  "axeyum-ir",
  "criterion",
+ "flate2",
  "rustix",
  "web-time",
 ]
