@@ -35,7 +35,7 @@ tools for its default build.
 ## Clone and orient yourself
 
 ```sh
-git clone https://github.com/mjbommar/axeyum.git
+git clone https://github.com/bommarito-consulting/axeyum.git
 cd axeyum
 git status --short --branch
 git log --oneline -5

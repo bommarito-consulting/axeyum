@@ -7,10 +7,10 @@ artifacts; the heavy inputs below are **gitignored** and must be re-fetched.
 ## 0. Get the code (the only thing that holds this session's work)
 
 Current work lives on **`main`** at `origin` =
-`github.com/mjbommar/axeyum.git`. On the new host:
+`github.com/bommarito-consulting/axeyum.git`. On the new host:
 
 ```sh
-git clone https://github.com/mjbommar/axeyum.git
+git clone https://github.com/bommarito-consulting/axeyum.git
 cd axeyum
 git checkout main
 git pull --ff-only origin main

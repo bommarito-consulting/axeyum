@@ -30,7 +30,7 @@ echo "  python: $(python3 --version)"
 export CARGO_TARGET_DIR="$RUN/cargo-target"
 
 echo; echo "=== clone artifact repo ==="
-git clone --quiet https://github.com/mjbommar/axeyum-rado-artifacts.git "$RUN/artifacts" || {
+git clone --quiet https://github.com/bommarito-consulting/axeyum-rado-artifacts.git "$RUN/artifacts" || {
   echo "FATAL: artifact clone failed"; exit 1; }
 echo "  commit: $(git -C "$RUN/artifacts" rev-parse HEAD)"
 
@@ -38,7 +38,7 @@ echo; echo "=== clone axeyum ($BRANCH) ==="
 if [ -n "${REPL_SEED:-}" ] && [ -f "$REPL_SEED" ]; then
   mkdir -p "$RUN/axeyum" && tar xzf "$REPL_SEED" -C "$RUN/axeyum" --strip-components=1
 else
-  git clone --quiet --branch "$BRANCH" https://github.com/mjbommar/axeyum.git "$RUN/axeyum" || {
+  git clone --quiet --branch "$BRANCH" https://github.com/bommarito-consulting/axeyum.git "$RUN/axeyum" || {
     echo "FATAL: axeyum clone failed"; exit 1; }
 fi
 echo "  commit: $(git -C "$RUN/axeyum" rev-parse HEAD)"

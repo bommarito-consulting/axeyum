@@ -1,7 +1,7 @@
 # axeyum-ir
 
 Typed terms and executable ground semantics for
-[Axeyum](https://github.com/mjbommar/axeyum). The crate owns sorts, disjoint
+[Axeyum](https://github.com/bommarito-consulting/axeyum). The crate owns sorts, disjoint
 user/internal symbol namespaces, a hash-consed append-only `TermArena`,
 lifetime-free `Copy` term IDs, exact and wide values, sort-checked builders, and
 the evaluator used for source-model replay.

@@ -16,7 +16,7 @@ repos=(
   https://github.com/prove-rs/z3.rs
   # Symbolic execution / reverse engineering references
   https://github.com/angr/angr
-  https://github.com/mjbommar/glaurung
+  https://github.com/bommarito-consulting/glaurung
   # Rewriting / e-graphs
   https://github.com/egraphs-good/egg
   https://github.com/egraphs-good/egglog

@@ -18,7 +18,7 @@ path has no C or C++ dependency.
 ## Clone and run the first query
 
 ```sh
-git clone https://github.com/mjbommar/axeyum.git
+git clone https://github.com/bommarito-consulting/axeyum.git
 cd axeyum
 cargo run -p axeyum-solver --features full --example first_smtlib_query
 ```

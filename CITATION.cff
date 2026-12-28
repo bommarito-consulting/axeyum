@@ -6,7 +6,7 @@ authors:
   - family-names: Bommarito
     given-names: Michael
     email: mike@273ventures.com
-repository-code: "https://github.com/mjbommar/axeyum"
+repository-code: "https://github.com/bommarito-consulting/axeyum"
 license: "MIT OR Apache-2.0"
 abstract: >-
   Axeyum is a Rust-first automated reasoning framework: typed term IR,

@@ -60,11 +60,11 @@ agent = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/mjbommar/axeyum"
-Repository = "https://github.com/mjbommar/axeyum"
-Documentation = "https://github.com/mjbommar/axeyum/blob/main/docs/user-guide/python.md"
-Issues = "https://github.com/mjbommar/axeyum/issues"
-Changelog = "https://github.com/mjbommar/axeyum/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/bommarito-consulting/axeyum"
+Repository = "https://github.com/bommarito-consulting/axeyum"
+Documentation = "https://github.com/bommarito-consulting/axeyum/blob/main/docs/user-guide/python.md"
+Issues = "https://github.com/bommarito-consulting/axeyum/issues"
+Changelog = "https://github.com/bommarito-consulting/axeyum/blob/main/CHANGELOG.md"
 
 [tool.maturin]
 # NO `sdist-include`, and the reason is measured rather than assumed.

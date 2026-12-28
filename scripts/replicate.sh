@@ -78,7 +78,7 @@ clone_with_retry() {
   for i in 1 2 3 4 5; do
     rm -rf "$SRC"
     if git clone --quiet --branch "$BRANCH" \
-         https://github.com/mjbommar/axeyum.git "$SRC"; then return 0; fi
+         https://github.com/bommarito-consulting/axeyum.git "$SRC"; then return 0; fi
     echo "  clone attempt $i failed; retrying in 60 s"
     sleep 60
   done

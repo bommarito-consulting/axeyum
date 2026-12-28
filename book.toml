@@ -17,8 +17,8 @@ language = "en"
 [output.html]
 default-theme = "rust"
 preferred-dark-theme = "ayu"
-git-repository-url = "https://github.com/mjbommar/axeyum"
-edit-url-template = "https://github.com/mjbommar/axeyum/edit/main/{path}"
+git-repository-url = "https://github.com/bommarito-consulting/axeyum"
+edit-url-template = "https://github.com/bommarito-consulting/axeyum/edit/main/{path}"
 additional-js = ["mermaid.min.js", "mermaid-init.js"]
 
 [output.html.search]

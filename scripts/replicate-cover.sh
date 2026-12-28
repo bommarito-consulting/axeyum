@@ -30,13 +30,13 @@ export CARGO_TARGET_DIR="$RUN/cargo-target"
 if [ -n "${REPL_SEED_ARTIFACTS:-}" ] && [ -f "$REPL_SEED_ARTIFACTS" ]; then
   mkdir -p "$RUN/artifacts" && tar xzf "$REPL_SEED_ARTIFACTS" -C "$RUN/artifacts" --strip-components=1
 else
-  git clone --quiet https://github.com/mjbommar/axeyum-rado-artifacts.git "$RUN/artifacts" || {
+  git clone --quiet https://github.com/bommarito-consulting/axeyum-rado-artifacts.git "$RUN/artifacts" || {
     echo "FATAL: artifact clone failed"; exit 1; }
 fi
 if [ -n "${REPL_SEED:-}" ] && [ -f "$REPL_SEED" ]; then
   mkdir -p "$RUN/axeyum" && tar xzf "$REPL_SEED" -C "$RUN/axeyum" --strip-components=1
 else
-  git clone --quiet --branch "$BRANCH" https://github.com/mjbommar/axeyum.git "$RUN/axeyum" || {
+  git clone --quiet --branch "$BRANCH" https://github.com/bommarito-consulting/axeyum.git "$RUN/axeyum" || {
     echo "FATAL: axeyum clone failed"; exit 1; }
 fi
 echo "  artifacts: $(git -C "$RUN/artifacts" rev-parse --short HEAD 2>/dev/null || echo seeded)"
